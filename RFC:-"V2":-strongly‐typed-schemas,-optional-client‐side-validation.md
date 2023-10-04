@@ -1,5 +1,5 @@
 # Request For Comments
-We are considering implementing a new Version 2 of GroqD, based on the PoC work done in #203.
+We are considering implementing a new Version 2 of GroqD, based on the PoC work done in #201, #202.
 
 ## Goals
 Currently, GroqD is unaware of the Sanity Scheam; it only validates the results.  
