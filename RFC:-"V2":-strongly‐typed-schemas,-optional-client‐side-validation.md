@@ -20,6 +20,8 @@ In order for this solution to be realistic and achievable, we need to solve this
 
 One possible solution is to create a CLI tool that can be used to generate the required "flattened" type definition from the Sanity schema.  This would be very similar to `graphql-codegen`.
 
+Another solution would be to allow developers to manually specify the types, by hand-editing each document type.  While this could be prone to errors, it would allow developers to strongly-type their schema, and could be a worthwhile tradeoff.
+
 ### Query Builder
 The majority of GroqD's API will be intact, but now with strong types.  Eg. `q.order('_createdAt', 'desc')` or `q.filterByType("product")`.
 
