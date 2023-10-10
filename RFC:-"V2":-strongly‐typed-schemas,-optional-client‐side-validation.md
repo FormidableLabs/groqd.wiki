@@ -1,1 +1,3 @@
-# Moved to https://github.com/FormidableLabs/groqd/discussions/227
+# Page Moved 
+
+https://github.com/FormidableLabs/groqd/discussions/227
